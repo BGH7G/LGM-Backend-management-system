@@ -36,3 +36,4 @@ Thumbs.db
 # Runtime uploads (keep folder via .gitkeep)
 public/images/**
 !public/images/.gitkeep
+/storage/databases/

@@ -65,6 +65,7 @@ async function ensureDefaultAdmin() {
 async function start() {
     try {
         await sequelize.sync();
+        await require('./model/lgmWeb/databaseModel').ensureResearchColumns();
         await ensureDefaultAdmin();
         app.listen(port, () => {
             console.log(`Example app listening on port ${port}`);
